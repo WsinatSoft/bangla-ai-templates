@@ -3,7 +3,7 @@
   "name": "Member Poster 04",
   "category": "Political",
   "type": "Member",
-  "version": 1,
+  "version": 2,
   "thumbnail": "https://raw.githubusercontent.com/WsinatSoft/bangla-ai-templates/main/thumbnails/member_004_demo.png",
   "background": "https://raw.githubusercontent.com/WsinatSoft/bangla-ai-templates/main/backgrounds/member_004.png",
   "canvas": { "width": 1080, "height": 1620, "format": "jpg" },
